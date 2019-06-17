@@ -1,1 +1,13 @@
-Welcome to the notebook wiki!
+## Bash
+
+## Atom (editor)
+
+## Git
+
+## Brew (package installer)
+
+## Python
+
+## Ruby
+
+## AWS
